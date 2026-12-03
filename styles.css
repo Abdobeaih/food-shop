@@ -25,7 +25,7 @@ body {
 
 .btn {
     display: inline-block;
-    background-color: #ff6b6b;
+    background-color: #d63031;
     color: white;
     padding: 10px 20px;
     border: none;
@@ -75,7 +75,7 @@ header .container {
 }
 
 .logo h1 {
-    color: #ff6b6b;
+    color: #d63031;
     font-size: 1.8rem;
 }
 
@@ -103,8 +103,8 @@ nav ul li a {
 
 nav ul li a:hover,
 nav ul li a.active {
-    color: #ff6b6b;
-    border-bottom: 2px solid #ff6b6b;
+    color: #d63031;
+    border-bottom: 2px solid #d63031;
 }
 
 .cart-icon {
@@ -116,14 +116,14 @@ nav ul li a.active {
 }
 
 .cart-icon:hover {
-    color: #ff6b6b;
+    color: #d63031;
 }
 
 .cart-count {
     position: absolute;
     top: -10px;
     right: -10px;
-    background-color: #ff6b6b;
+    background-color: #d63031;
     color: white;
     border-radius: 50%;
     width: 20px;
@@ -136,7 +136,7 @@ nav ul li a.active {
 
 /* Hero Section */
 .hero {
-    background: linear-gradient(rgba(0, 0, 0, 0.5), rgba(0, 0, 0, 0.5)), url('https://images.unsplash.com/photo-1504674900247-0877df9cc836?ixlib=rb-1.2.1&auto=format&fit=crop&w=1350&q=80');
+    background: linear-gradient(rgba(0, 0, 0, 0.5), rgba(0, 0, 0, 0.5)), url('https://images.unsplash.com/photo-1504674900247-0877df9cc836?ixlib=rb-1.2.1&auto=format&fit=crop&w=900&q=60');
     background-size: cover;
     background-position: center;
     color: white;
@@ -182,7 +182,7 @@ nav ul li a.active {
 }
 
 .filter-btn.active {
-    background-color: #ff6b6b;
+    background-color: #d63031;
     color: white;
 }
 
@@ -231,7 +231,7 @@ nav ul li a.active {
 
 .item-info .price {
     font-weight: bold;
-    color: #ff6b6b;
+    color: #d63031;
     font-size: 1.2rem;
 }
 
@@ -243,7 +243,7 @@ nav ul li a.active {
 }
 
 .add-to-cart {
-    background-color: #ff6b6b;
+    background-color: #d63031;
     color: white;
     border: none;
     padding: 8px 15px;
@@ -288,7 +288,7 @@ nav ul li a.active {
 
 .contact-item i {
     font-size: 1.5rem;
-    color: #ff6b6b;
+    color: #d63031;
     margin-right: 10px;
 }
 
@@ -312,7 +312,7 @@ nav ul li a.active {
 .contact-form input:focus,
 .contact-form textarea:focus {
     outline: none;
-    border-color: #ff6b6b;
+    border-color: #d63031;
     box-shadow: 0 0 0 2px rgba(255, 107, 107, 0.2);
 }
 
@@ -357,7 +357,7 @@ nav ul li a.active {
 }
 
 .close-cart:hover {
-    color: #ff6b6b;
+    color: #d63031;
 }
 
 .cart-items {
@@ -390,7 +390,7 @@ nav ul li a.active {
 }
 
 .cart-item-price {
-    color: #ff6b6b;
+    color: #d63031;
     font-weight: bold;
 }
 
@@ -425,7 +425,7 @@ nav ul li a.active {
 }
 
 .remove-item {
-    color: #ff6b6b;
+    color: #d63031;
     cursor: pointer;
     margin-left: 15px;
     transition: transform 0.3s ease;
@@ -478,7 +478,7 @@ nav ul li a.active {
 }
 
 .close-checkout:hover {
-    color: #ff6b6b;
+    color: #d63031;
 }
 
 .checkout-form {
@@ -510,7 +510,7 @@ nav ul li a.active {
 .form-group textarea:focus,
 .form-group select:focus {
     outline: none;
-    border-color: #ff6b6b;
+    border-color: #d63031;
     box-shadow: 0 0 0 2px rgba(255, 107, 107, 0.2);
 }
 
@@ -534,7 +534,7 @@ footer {
 }
 
 .social-icons a:hover {
-    color: #ff6b6b;
+    color: #d63031;
     transform: translateY(-5px);
 }
 
